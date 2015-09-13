@@ -2,7 +2,7 @@
 Este documento visa coletar, analisar e definir necessidades e recursos de nível superior do <<Nome do Sistema>>. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades.
 
 ## Referências
-[Esta subseção fornece uma lista completa de todos os documentos mencionados em qualquer outra parte do documento Visão. Identifique cada documento por título, número do relatório (se aplicável), data e organização de publicação. Especifique as fontes a partir das quais as referências podem ser obtidas. Essas informações podem ser fornecidas por um anexo ou outro documento.]
+Template rup Documento de visão
 
 # Posicionamento
 ## Descrição do Problema
