@@ -1,5 +1,3 @@
-# Especificação de Caso do Solicitar Empréstimo
-
 ## Descrição do Caso de Uso
 Este caso de uso, a ser executado pelo ator Jogador, tem como finalidade a solicitação de empréstimo de um jogo anteriormente anunciado por outro Jogador.
 
