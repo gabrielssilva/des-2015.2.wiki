@@ -27,13 +27,13 @@
 
 ## Detalhamento dos Casos de Uso
 
-- UC01
-- UC02
-- UC03
-- UC04
-- UC05
-- UC06
-- UC07
-- UC08
-- UC09
-- UC10
+- [[UC01: Criar Anúncio|Especificação-de-Caso-de-Uso-Criar-Anúncio]]
+- [[UC02: Buscar Game|Especificação-do-Caso-de-Buscar-Game]]
+- [[UC03: Propor Troca|Especificação-do-Caso-de-Propor-Troca]]
+- [[UC04: Solicitar Empréstimo|Especificação-de-Caso-do-Solicitar-Empréstimo]]
+- [[UC05: Avaliar Jogador|Especificação-do-Caso-de-Uso-Avaliar-Jogador]]
+- [[UC06: Acompanhar Anúncio|Especificação-do-Caso-de-Acompanhar-Anúncio]]
+- [[UC07: Atualizar Informações da transação|Especificação-do-Caso-de-Uso-Atualizar-Informações-da-Transação]]
+- [[UC08: Editar Anúncio|Especificação-do-Caso-de-Uso-Editar-Anúncio]]
+- [[UC09: Enviar Mensagem a Jogador|Especificação-do-Caso-de-Uso-Enviar-Mensagem-a-Jogador]]
+- [[UC10: Fazer Cadastro no Sistema|Especificação-do-Caso-de-Uso-Fazer-Cadastro-no-Sistema]]
