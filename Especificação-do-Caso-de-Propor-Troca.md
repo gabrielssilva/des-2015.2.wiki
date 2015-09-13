@@ -1,5 +1,3 @@
-# Especificação do Caso de Propor Troca
-
 ## Descrição do Caso de Uso
 Este caso de uso, a ser executado pelo ator Jogador, tem como finalidade a proposição de uma troca de jogos entre jogadores a partir de um anúncio criado.
 
