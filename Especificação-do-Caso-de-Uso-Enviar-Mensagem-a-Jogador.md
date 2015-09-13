@@ -4,7 +4,7 @@ Este caso de uso, a ser executado pelo ator Jogador, tem como finalidade enviar 
 # Fluxo de Eventos
 ## Fluxo Básico
 
-# O caso de uso é iniciado assim que o Jogador escolhe a opção de Avaliar Jogador.
+O caso de uso é iniciado assim que o Jogador escolhe a opção de Avaliar Jogador.
 
 |Passo|Ação do Usuário|Resposta do Sistema|
 |---|---|---|
