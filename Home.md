@@ -13,3 +13,4 @@
 ## Artefatos da Fase de Elaboração
 
 - [[Modelo de Domínio]]
+- [[Diagramas de Sequência]]
