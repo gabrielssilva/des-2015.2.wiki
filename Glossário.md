@@ -1,13 +1,12 @@
 ## Introdução
 
 ### Finalidade
+Este documento tem como finalidade elucidar termos técnicos ou específicos ao domínio, relevantes ao entendimento do contexto e da documentação.
 
 ### Escopo
-
 Os termos descritos neste documento dizem respeito ao sistema de troca e empréstimo de jogos.
 
 ### Visão Geral
-
 No restante do documento serão indicados os termos relevantes para o entendimento do domínio e suporte à leitura do restante da documentação. Tais termos serão classificados em duas seções, termos do domínio, e termos técnicos.
 
 ## Definições
