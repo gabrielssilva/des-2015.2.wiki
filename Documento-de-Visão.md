@@ -1,5 +1,5 @@
 # Introdução
-Este documento visa coletar, analisar e definir necessidades e recursos de nível superior do <<Nome do Sistema>>. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades.
+Este documento visa coletar, analisar e definir necessidades e recursos de nível superior do Site Coop. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades.
 
 ## Referências
 Template rup Documento de visão
