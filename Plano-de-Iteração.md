@@ -35,11 +35,11 @@ Analisar a execução do projeto, saber quais são as atividades a serem feitas 
 |Documento de Visão|Ana Carolina e Gabriel|24/09/2015|25/09/2015|
 |Plano de Iteração|Ana Carolina|26/09/2015|28/09/2015|
 |Regras de negócio|Gabriel|31/08/2015|31/08/2015|
+|Especificação de Casos de Uso|Gabriel|29/08/2015|13/09/2015|
 |Especificação Suplementar|Ana Carolina|12/09/2015|12/09/2015|
-|Especificação de Casos de Uso|Gabriel|08/09/2015|13/09/2015|
-|Criação do repositório|Gabriel|02/09/2015|02/09/2015|
 |Elaboração|
 |Iteração 2||31/08/2015|13/09/2015|
+|Criação do repositório|Gabriel|02/09/2015|02/09/2015|
 |Diagrama de classe|Cristiano|13/09/2015|13/09/2015|
 |Modelo de Domínio|Cristiano e Gabriel|13/09/2015|13/09/2015|
 |Diagrama de sequência (Cadastro e Jogo)|Ana Carolina|13/09/2015|13/09/2015|
@@ -64,7 +64,6 @@ A funcionalidade será considerada concluída quando:
 * Estiver pronta para uso.
 
 A qualidade será aferida junto ao cliente em entregas marcadas durante o semestre.
-
 
 
 
