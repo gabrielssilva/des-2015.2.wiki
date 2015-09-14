@@ -14,3 +14,4 @@
 
 - [[Modelo de Domínio]]
 - [[Diagramas de Sequência]]
+- [[Documento de Arquitetura]]
