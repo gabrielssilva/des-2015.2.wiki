@@ -20,7 +20,7 @@ Documento de visão
 Modelo de Casos de Uso
 
 ##Plano
-Analisar a execução do projeto, saber quais são as atividades a serem feitas e o tempo para que elas sejam executadas. Cada iteração terá duração de 14 dias. A iteração 1, teve duração de 7 dias, por ter atividades mais rápidas.
+Analisar a execução do projeto, saber quais são as atividades a serem feitas e o tempo para que elas sejam executadas. Cada iteração terá duração de 14 dias. 
 
 ###Cronograma
 
