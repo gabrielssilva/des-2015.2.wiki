@@ -1,6 +1,6 @@
 # Wiki
 
-## Artefatos da Fase de Iniciação
+## Artefatos da Fase de Concepção
 
 - [[Documento de Visão]]
 - [[Especificação de Casos de Uso]]
