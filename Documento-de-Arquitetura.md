@@ -33,3 +33,19 @@ O Coop tem como Caso de Uso base:
 ![Caso de Uso base](https://drive.google.com/open?id=0B3yaBD0SgM3dUUdmNHlxTGlsWTA)
 
 
+##4.1 Realizações de Caso de Uso
+O caso de uso ocorre quando um jogador deseja realizar um empréstimo ou troca de um jogo, para isso é necessário alguns passos para realização da transação, estes passos estão definidos nas Especificações de Caso de Uso.
+
+
+#5 Visão Lógica
+A descrição da visão lógica da arquitetura descreve as classes mais importantes, sua organização em pacotes e subsistemas de serviço, e a organização desses subsistemas em camadas. Descreve também as realizações de caso de uso mais importantes como, por exemplo, os aspectos dinâmicos da arquitetura. Os diagramas de classe podem ser incluídos para ilustrar os relacionamentos entre as classes, os subsistemas, os pacotes e as camadas arquiteturalmente significativas.
+O sistema Coop será feito na estrutura MTV, e terá acesso por qualquer usuário com internet.
+
+A visão lógica do Coop é composta por 3 pacotes principais:
+* Model: representa a parte de sua aplicação que implementa a lógica do negócio. É responsável por obter os dados convertendo-os em conceitos significativos para sua aplicação, assim como, processar, validar, associar e qualquer outra tarefa relativa ao tratamento dos dados.
+* Template : exibe uma representação dos dados modelados. Sendo separada do objeto Model, é responsável por usar as informações disponibilizadas para produzir qualquer interface de apresentação que o sistema possa necessitar.
+* View: lida com as requisições dos usuários. É responsável por retornar uma resposta com a ajuda das camadas Model e Template
+
+Também composto pela camada de Banco de Dados, onde irão persistir os dados cadastrados no sistema Coop.
+
+
