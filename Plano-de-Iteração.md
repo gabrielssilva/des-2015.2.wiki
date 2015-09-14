@@ -32,7 +32,6 @@ Analisar a execução do projeto, saber quais são as atividades a serem feitas 
 |Formação do grupo|Todos|24/08/2015|24/08/2015|
 |Definição do tema|Todos|31/08/2015|31/08/2015|
 |Definição da tecnologia|Todos|31/08/2015|31/08/2015|
-|Iteração 2||31/08/2015|13/09/2015|
 |Criação do repositório|Gabriel|02/09/2015|02/09/2015|
 |Documento de Visão|Ana Carolina e Gabriel|01/09/2015|02/09/2015|
 |Regras de negócio|Gabriel|06/09/2015|06/09/2015|
