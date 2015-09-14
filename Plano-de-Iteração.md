@@ -4,8 +4,8 @@
 
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|08/09/2015|1.0|Versão inicial|Ana Carolina|
-|11/09/2015|1.1|Ajustes no cronograma|Ana Carolina|
+|26/08/2015|1.0|Versão inicial|Ana Carolina|
+|28/08/2015|1.1|Ajustes no cronograma|Ana Carolina|
 
 
 ##Introdução
@@ -28,16 +28,16 @@ Analisar a execução do projeto, saber quais são as atividades a serem feitas 
 |Atividade|Responsável|Início|Fim|
 |---------|-----------|------|---|
 |Fase: Concepção|
-|Iteração 1||24/08/2015|31/08/2015|
-|Formação do grupo|Todos|24/08/2015|24/08/2015|
-|Definição do tema|Todos|31/08/2015|31/08/2015|
-|Definição da tecnologia|Todos|31/08/2015|31/08/2015|
-|Criação do repositório|Gabriel|02/09/2015|02/09/2015|
-|Documento de Visão|Ana Carolina e Gabriel|01/09/2015|02/09/2015|
-|Regras de negócio|Gabriel|06/09/2015|06/09/2015|
-|Plano de Iteração|Ana Carolina|08/09/2015|11/09/2015|
+|Iteração 1||17/08/2015|31/08/2015|
+|Formação do grupo|Todos|17/08/2015|17/08/2015|
+|Definição do tema|Todos|21/08/2015|21/08/2015|
+|Definição da tecnologia|Todos|21/08/2015|21/08/2015|
+|Documento de Visão|Ana Carolina e Gabriel|24/09/2015|25/09/2015|
+|Plano de Iteração|Ana Carolina|26/09/2015|28/09/2015|
+|Regras de negócio|Gabriel|31/08/2015|31/08/2015|
 |Especificação Suplementar|Ana Carolina|12/09/2015|12/09/2015|
 |Especificação de Casos de Uso|Gabriel|08/09/2015|13/09/2015|
+|Criação do repositório|Gabriel|02/09/2015|02/09/2015|
 |Elaboração|
 |Iteração 2||31/08/2015|13/09/2015|
 |Diagrama de classe|Cristiano|13/09/2015|13/09/2015|
@@ -64,7 +64,6 @@ A funcionalidade será considerada concluída quando:
 * Estiver pronta para uso.
 
 A qualidade será aferida junto ao cliente em entregas marcadas durante o semestre.
-
 
 
 
