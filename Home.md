@@ -8,5 +8,6 @@
 - [[Glossário]]
 - [[Regras de Negócio]]
 - [[Plano de Iteração]]
+- [[Diagramas]]
 
 ## Artefatos da Fase de Elaboração
