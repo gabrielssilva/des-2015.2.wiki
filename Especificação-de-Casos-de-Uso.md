@@ -2,7 +2,7 @@
 
 ## Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](https://lh6.googleusercontent.com/mUf_PiwEouxm7X2gvWQ4xBtqBWBr_O7k5L6ZNLZyUo9IXuZoldNoxlVhIxZgS-0KuJAv75AityoTZpY=w2512-h1216-rw)
+![Diagrama de Casos de Uso](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/Basic%20Use%20Case%20Diagram%20-%20Use%20Case.png)
 
 ### Identificação dos Atores
 
