@@ -4,7 +4,8 @@
 
 - [[Documento de Visão]]
 - [[Especificação de Casos de Uso]]
-- [[Especificação de Suplementar]]
+- [[Especificação Suplementar|Especificação-de-Suplementar]]
+- [[Glossário]]
 - [[Regras de Negócio]]
 
 ## Artefatos da Fase de Elaboração
