@@ -44,9 +44,7 @@ Analisar a execução do projeto, saber quais são as atividades a serem feitas 
 |Diagrama de classe|Cristiano|13/09/2015|13/09/2015|
 |Modelo de Domínio|Cristiano e Gabriel|13/09/2015|13/09/2015|
 |Diagrama de sequência (Cadastro e Jogo)|Ana Carolina|13/09/2015|13/09/2015|
-|Construção|
-|Iteração 2||31/08/2015|13/09/2015|
-|Implementação - Manter Usuário|Cristiano|08/09/2015|11/09/2015|
+|Implementação - Fazer Cadastro no Sistema|Cristiano|08/09/2015|11/09/2015|
 |Teste - Manter Usuário|Cristiano|12/09/2015|13/09/2015|
 |1ª Entrega|Todos|14/09/2015|14/09/2015|
 
@@ -67,7 +65,6 @@ A funcionalidade será considerada concluída quando:
 * Estiver pronta para uso.
 
 A qualidade será aferida junto ao cliente em entregas marcadas durante o semestre.
-
 
 
 
