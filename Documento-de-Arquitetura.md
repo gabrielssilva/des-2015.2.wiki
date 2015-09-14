@@ -30,7 +30,7 @@ A Visualização de Caso de Uso é uma entrada importante para a seleção do co
 O caso de uso é iniciado pelo ator representado pelo Jogador.
 O Coop tem como Caso de Uso base:
 
-![Caso de Uso base](https://lh4.googleusercontent.com/CKpoQ9nWPAOvnmMRyIxAtXwq4b6h_K5bKi1oJYn8xFtbRCJwgqc9Z4Q-WBYjnnuSFzUECTFxXtRj8Pw=w2512-h1216-rw)
+![Diagrama de Caso de Uso](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/Basic%20Use%20Case%20Diagram%20-%20Use%20Case.png)
 
 
 ##4.1 Realizações de Caso de Uso
@@ -48,3 +48,4 @@ A visão lógica do Coop é composta por 3 pacotes principais:
 
 Também composto pela camada de Banco de Dados, onde irão persistir os dados cadastrados no sistema Coop.
 
+![Visão Lógica da Arquitetura](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/mtv.png)
