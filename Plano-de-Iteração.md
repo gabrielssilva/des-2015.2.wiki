@@ -1,13 +1,5 @@
 # Plano de Iteração
 
-## Histórico da Revisão
-
-|Data|Versão|Descrição|Autor|
-|----|------|---------|-----|
-|26/08/2015|1.0|Versão inicial|Ana Carolina|
-|28/08/2015|1.1|Ajustes no cronograma|Ana Carolina|
-
-
 ##Introdução
 ###Finalidade
 Esse documento procurar mostrar como será o andamento do projeto através das iterações já executadas e as que serão executadas futuramente, descrevendo as atividades e tarefas definidas pelo 
