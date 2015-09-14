@@ -27,13 +27,12 @@ Analisar a execução do projeto, saber quais são as atividades a serem feitas 
 
 |Atividade|Responsável|Início|Fim|
 |---------|-----------|------|---|
-|Iteração 1||24/08/2015|31/08/2015|
 |Fase: Concepção|
+|Iteração 1||24/08/2015|31/08/2015|
 |Formação do grupo|Todos|24/08/2015|24/08/2015|
 |Definição do tema|Todos|31/08/2015|31/08/2015|
 |Definição da tecnologia|Todos|31/08/2015|31/08/2015|
-|Iteração 2||31/08/2015|13/09/2015
-|Concepção|
+|Iteração 2||31/08/2015|13/09/2015|
 |Criação do repositório|Gabriel|02/09/2015|02/09/2015|
 |Documento de Visão|Ana Carolina e Gabriel|01/09/2015|02/09/2015|
 |Regras de negócio|Gabriel|06/09/2015|06/09/2015|
@@ -41,10 +40,12 @@ Analisar a execução do projeto, saber quais são as atividades a serem feitas 
 |Especificação Suplementar|Ana Carolina|12/09/2015|12/09/2015|
 |Especificação de Casos de Uso|Gabriel|08/09/2015|13/09/2015|
 |Elaboração|
+|Iteração 2||31/08/2015|13/09/2015|
 |Diagrama de classe|Cristiano|13/09/2015|13/09/2015|
 |Modelo de Domínio|Cristiano e Gabriel|13/09/2015|13/09/2015|
 |Diagrama de sequência (Cadastro e Jogo)|Ana Carolina|13/09/2015|13/09/2015|
 |Construção|
+|Iteração 2||31/08/2015|13/09/2015|
 |Implementação - Manter Usuário|Cristiano|08/09/2015|11/09/2015|
 |Teste - Manter Usuário|Cristiano|12/09/2015|13/09/2015|
 |1ª Entrega|Todos|14/09/2015|14/09/2015|
@@ -55,7 +56,7 @@ As iterações são realizadas e planejadas pelos integrantes do grupo Ana Carol
 O projeto não visa ter lucro, por estar sendo desenvolvido dentro da disciplina Desenho de Software, ministrada pela professora Milene Serrano, na Universidade de Brasília. 
 
 ##Casos de Uso
-Na iteração 2 será desenvolvido o caso de uso Manter Usuário, referente ao cadastro, alteração e exclusão do perfil do usuário.
+Na iteração 2 será desenvolvido o caso de uso Fazer Cadastro no Sistema, referente ao cadastro, alteração e exclusão do perfil do usuário.
 
 ##Critérios de Avaliação
 A funcionalidade será considerada concluída quando:
