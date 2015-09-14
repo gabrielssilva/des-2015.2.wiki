@@ -8,6 +8,8 @@
 - [[Glossário]]
 - [[Regras de Negócio]]
 - [[Plano de Iteração]]
-- [[Diagramas]]
+- [[Diagrama de Caso de Uso]]
 
 ## Artefatos da Fase de Elaboração
+
+- [[Modelo de Domínio]]
