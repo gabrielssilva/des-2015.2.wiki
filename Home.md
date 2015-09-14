@@ -7,5 +7,6 @@
 - [[Especificação Suplementar|Especificação-de-Suplementar]]
 - [[Glossário]]
 - [[Regras de Negócio]]
+- [[Plano de Iteração]]
 
 ## Artefatos da Fase de Elaboração
