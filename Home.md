@@ -5,7 +5,7 @@
 |Nome                    |Matrícula |
 |------------------------|----------|
 |Ana Carolina Lopes      |09/0078659|
-|Cristiano Costa de Sousa|10/0044320|
+|Cristiano Costa de Sousa|10/44320|
 |Gabriel dos Santos Silva|12/0011727|
 ## Artefatos da Fase de Concepção
 
