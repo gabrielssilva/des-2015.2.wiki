@@ -1,4 +1,4 @@
-# Modelo de Casos de Uso
+# Especificação de Casos de Uso
 
 ## Histórico de versão
 
