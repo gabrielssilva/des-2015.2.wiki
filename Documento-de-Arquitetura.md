@@ -1,3 +1,9 @@
+## Histórico de versão
+
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|13/09/2015|1.0|Versão Inicial| Cristiano Costa|
+
 #Coop
 #Documento de Arquitetura de Software
 
