@@ -1,3 +1,10 @@
+## Histórico de versão
+
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|08/09/2015|1.0| Elaboração Inicial|Ana Carolina|
+|13/09/2015|1.1|Atualização do cronograma|Ana Carolina|
+
 # Plano de Iteração
 
 ##Introdução
