@@ -84,6 +84,8 @@ Abaixo estão listadas algumas características , bem alto nível, que o sistema
 
 # Outros Requisitos do Produto
 
+Abaixo estão listados alguns requisitos não funcionais do sistema. Eles serão mais detalhados na Especificação Suplementar.
+
 |Requisito|Recurso|
 |---|---|
 |RNF01|O sistema será acessado pela internet.|
