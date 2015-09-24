@@ -1,3 +1,14 @@
+#Histórico da Revisão
+
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|01/09/2015|1.0|Adição de Template e conteúdo|Ana Carolina|
+|01/09/2015|1.1|Adição de conteúdo|Gabriel Silva| 
+|02/09/2015|1.2|Adição de recursos do produto|Ana Carolina|
+|02/09/2015|1.3|Adição de recursos do produto|Gabriel Silva|
+|23/09/2015|1.4|Refinamento|Ana Carolina|
+
+
 # Introdução
 Este documento visa coletar, analisar e definir necessidades e recursos de nível superior do Site Coop. Ele se concentra nos recursos necessários aos envolvidos e aos usuários-alvo e nas razões que levam a essas necessidades.
 
@@ -50,7 +61,7 @@ Com a ausência de uma plataforma para centralizar oportunidades de troca e empr
 
 # Visão Geral do Produto
 
-O <nome do sistema> propõe uma rede social que sirva de intermédio entre jogadores que querem trocar ou emprestar jogos. O sistema envolve a criação e vizualização de anúncios, a existência de perfis de usuário, avaliações, e acompanhamento de transações.
+O sistema Coop propõe uma rede social que sirva de intermédio entre jogadores que querem trocar ou emprestar jogos. O sistema envolve a criação e visualização de anúncios, a existência de perfis de usuário, avaliações, e acompanhamento de transações.
 
 ## Perspectiva do Produto
 
@@ -61,14 +72,14 @@ Abaixo estão listadas algumas características , bem alto nível, que o sistema
 
 |Funcionalidade|Descrição|Prioridade|
 |---|---|---|
-|Manter Usuário|O sistema deverá permitir cadastro, alteração e exclusão do usuário.|Alta|
-|Login|O usuário poderá logar no sistema, inserindo seu nome de usuário e senha.|Alta|
+|Fazer cadastro no sistema|O sistema deverá permitir cadastro, alteração e exclusão do usuário.|Alta|
+|Logar no sistema|O usuário poderá logar no sistema, inserindo seu nome de usuário e senha.|Alta|
 |Manter game|O sistema irá permitir que o usuário insira, exclua ou altere um game seu, que ele queira trocar ou emprestar.|Alta|
-|Procurar game|O usuário poderá pesquisar por um game, por nome ou gênero.|Alta|
-|Solicitar Empréstimo de game|O usuário poderá solicitar o empréstimo de um jogo anunciado por outro jogador.|Alta|
-|Solicitar Troca de game|O usuário poderá solicitar a troca de um jogo anunciado, relacionando com um de seus jogos disponíveis.|Alta|
-|Acompanhar transação|Os usuários envolvidos em uma transação (troca ou empréstimo) poderão consultar ou alterar as informações, como por exemplo a data de devolução|Alta|
-|Envio de mensagens|O sistema deverá possibilitar a comunicação entre usuários através de mensagens.|Média|
+|Buscar game|O usuário poderá pesquisar por um game, por nome ou gênero.|Alta|
+|**Solicitar Empréstimo de game**|O usuário poderá solicitar o empréstimo de um jogo anunciado por outro jogador.|Alta|
+|**Solicitar Troca de game**|O usuário poderá solicitar a troca de um jogo anunciado, relacionando com um de seus jogos disponíveis.|Alta|
+|**Acompanhar transação**|Os usuários envolvidos em uma transação (troca ou empréstimo) poderão consultar ou alterar as informações, como por exemplo a data de devolução|Alta|
+|Enviar mensagens|O sistema deverá possibilitar a comunicação entre usuários através de mensagens.|Média|
 |Avaliar Usuário|O sistema deverá permitir que os usuários possam se avaliar, quanto a reputação.|Média|
 
 # Outros Requisitos do Produto
