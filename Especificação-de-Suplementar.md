@@ -35,10 +35,12 @@ O site deverá ter o menor tempo de resposta possível a cada ação do usuário
 
 ##Suportabilidade
 O usuário deverá conseguir acessar pelos navegadores Google Chrome (> 45.0.0) e Mozilla Firefox (> 40.0.0).
+
 O software será desenvolvido seguindo os padrões da linguagem em que está sendo implementado, para que assim seja fácil fazer a manutenção do mesmo.
 
 ##Interfaces
 O site buscará ter uma interface agradável e atraente para o público alvo. O site não terá uma interface responsiva, ou seja, terá que ser acessível apenas pelo browser.
+
 Assim como na verificação da usabilidade, após os usuários utilizarem o sistema, será aplicado um questionário sobre a interface.
 
 ##Requisitos de Licenciamento
