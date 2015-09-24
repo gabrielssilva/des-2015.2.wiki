@@ -1,5 +1,10 @@
 # Especificação de Casos de Uso
 
+## Histórico de versão
+
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|13/09/2015|1.0| Criação documento e Especificação dos casos de uso|Gabriel Silva|
 ## Diagrama de Casos de Uso
 
 ![Diagrama de Casos de Uso](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/Basic%20Use%20Case%20Diagram%20-%20Use%20Case.png)
