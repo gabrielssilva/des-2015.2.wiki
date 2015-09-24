@@ -1,3 +1,9 @@
+## Histórico de versão
+
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|07/09/2015|1.0|Versão Inicial|Gabriel Siva|
+
 ## Introdução
 
 ### Finalidade
