@@ -1,3 +1,9 @@
+## Histórico de versão
+
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-----|
+|05/07/2015|1.0|Versão Inicial|Gabriel Silva|
+
 ## Introdução
 ### Finalidade
 Este documento tem como finalidade definir a terminologia do domínio do projeto. Sua intenção não é de definir um glossário, mas de descrever os termos usados no contexto de trabalho, esclarecendo como o negócio funciona.
