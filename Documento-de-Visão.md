@@ -2,7 +2,7 @@
 
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
-|24/08/2015|1.0|Adição de Template e conteúdo|Ana Carolina|
+|01/09/2015|1.0|Adição de Template e conteúdo|Ana Carolina|
 |01/09/2015|1.1|Adição de conteúdo|Gabriel Silva| 
 |02/09/2015|1.2|Adição de recursos do produto|Ana Carolina|
 |02/09/2015|1.3|Adição de recursos do produto|Gabriel Silva|
