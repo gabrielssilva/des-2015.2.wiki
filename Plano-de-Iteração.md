@@ -18,7 +18,7 @@ O documento mostrará o cronograma a ser seguido pelo grupo, mostrará de forma 
 Documento de visão
 Modelo de Casos de Uso
 
-##Plano
+##Planejamento das iterações
 Foi definido pelo grupo que cada iteração terá duração de 14 dias. Foi considerada uma iteração inicial, que teve duração de 7 dias, por possuir atividades mais rápidas, relativas a definição de grupo, tema e tecnologia do projeto. Por isso ao todo serão realizadas 7 iterações.
 
 Abaixo será mostrado as datas de início e fim das iterações. As atividades, fases e artefatos gerados por cada uma, serão melhor detalhadas no cronograma.
@@ -32,6 +32,13 @@ Abaixo será mostrado as datas de início e fim das iterações. As atividades, 
 |4|12/10/2015|25/10/2015|
 |5|26/10/2015|08/11/2015|
 |6|09/11/2015|22/11/2015|
+
+###Cronograma
+
+O cronograma completo pode ser visualizado através do link https://drive.google.com/open?id=0B3yaBD0SgM3dZF9TcE5YcXl1TDA.
+
+As iterações serão detalhadas abaixo:
+
 
 ##Recursos
 
