@@ -12,7 +12,7 @@
 Esse documento procurar mostrar como será o andamento do projeto através das iterações já executadas e as que serão executadas futuramente, descrevendo as atividades e tarefas definidas pelo 
 
 ###Escopo
-O documento mostrará o cronograma a ser seguido pelo grupo, mostrará de forma abrangente quais atividades serão e estão sendo executadas, os prazos das atividades e quem será responsável por elas.
+O documento mostrará o cronograma a ser seguido pelo grupo, mostrará de forma abrangente quais atividades serão e estão sendo executadas, os prazos das atividades.
 
 ###Referências
 Documento de visão
