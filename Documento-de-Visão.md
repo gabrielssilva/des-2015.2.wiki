@@ -76,9 +76,9 @@ Abaixo estão listadas algumas características , bem alto nível, que o sistema
 |Logar no sistema|O usuário poderá logar no sistema, inserindo seu nome de usuário e senha.|Alta|
 |Manter game|O sistema irá permitir que o usuário insira, exclua ou altere um game seu, que ele queira trocar ou emprestar.|Alta|
 |Buscar game|O usuário poderá pesquisar por um game, por nome ou gênero.|Alta|
-|**Solicitar Empréstimo de game**|O usuário poderá solicitar o empréstimo de um jogo anunciado por outro jogador.|Alta|
-|**Solicitar Troca de game**|O usuário poderá solicitar a troca de um jogo anunciado, relacionando com um de seus jogos disponíveis.|Alta|
-|**Acompanhar transação**|Os usuários envolvidos em uma transação (troca ou empréstimo) poderão consultar ou alterar as informações, como por exemplo a data de devolução|Alta|
+|Solicitar Empréstimo de game|O usuário poderá solicitar o empréstimo de um jogo anunciado por outro jogador.|Alta|
+|Solicitar Troca de game|O usuário poderá solicitar a troca de um jogo anunciado, relacionando com um de seus jogos disponíveis.|Alta|
+|Acompanhar transação|Os usuários envolvidos em uma transação (troca ou empréstimo) poderão consultar ou alterar as informações, como por exemplo a data de devolução|Alta|
 |Enviar mensagens|O sistema deverá possibilitar a comunicação entre usuários através de mensagens.|Média|
 |Avaliar Usuário|O sistema deverá permitir que os usuários possam se avaliar, quanto a reputação.|Média|
 
