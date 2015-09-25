@@ -47,6 +47,8 @@ A funcionalidade será considerada concluída quando:
 
 A qualidade será aferida junto ao cliente e também com a professora em entregas marcadas durante o semestre.
 
+|Entrega|Data|
+|-------|----|
 |Entrega 1|14/09/2015|
 |Entrega 2|09/10/2015|
 |Entrega 3|26/10/2015|
