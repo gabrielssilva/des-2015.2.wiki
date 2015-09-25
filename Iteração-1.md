@@ -13,8 +13,7 @@
 |Glossário|Define termos importantes usados pelo projeto.|
 |Especificação de Caso de Uso|Conjunto de instâncias de casos de uso, no qual cada instância é uma seqüência de ações realizada por um sistema que produz um resultado de valor observável para determinado ator.|
 |Modelo de Domínio|uma visualização dos conceitos do domínio; um modelo estático de informação das entidades do domínio.|
-|Diagrama de Sequência|Trata-se de um diagrama útil para representar a sequência dos eventos de
-sistema em um cenário de um caso de uso.|
+|Diagrama de Sequência|Trata-se de um diagrama útil para representar a sequência dos eventos de sistema em um cenário de um caso de uso.|
 |Documento de Arquitetura|Fornece uma visão geral de arquitetura abrangente do sistema, usando diversas visões de arquitetura para descrever diferentes aspectos do sistema.|
 
 ## Casos de Uso
