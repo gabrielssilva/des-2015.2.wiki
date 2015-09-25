@@ -1,5 +1,7 @@
 # Iteração 1
 
+Detalhamento da iteração 1, contendo os artefatos gerados nela e o seu cronograma. Nessa iteração foi definido a visão inicial do projeto, seus requisitos, o objetivo, entre outras características do sistema, assim como um pequeno incremento do software.
+
 ## Cronograma
 
 ## Artefatos Gerados
