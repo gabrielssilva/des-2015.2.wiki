@@ -40,6 +40,8 @@ O cronograma completo pode ser visualizado através do link https://drive.google
 As iterações serão detalhadas abaixo:
 
 - [[Iteração Inicial]]
+- [[Iteração 1]]
+- [[Iteração 2]]
 
 
 ##Recursos
@@ -62,6 +64,5 @@ A qualidade será aferida junto ao cliente e também com a professora em entrega
 |Entrega 2|09/10/2015|
 |Entrega 3|26/10/2015|
 |Entrega 4|23/11/2015|
-
 
 
