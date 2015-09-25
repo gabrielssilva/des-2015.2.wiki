@@ -5,9 +5,15 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |13/09/2015|1.0| Criação do documento e Especificação dos casos de uso|Gabriel Silva|
+|22/09/2015|1.1| Refinamento do Diagrama de Casos de Uso|Gabriel Silva|
+
 ## Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/Basic%20Use%20Case%20Diagram%20-%20Use%20Case.png)
+![Diagrama de Casos de Uso](https://lh4.googleusercontent.com/-sB1wr_eDDkWDs95mfLbIv3y9d79GxKpiDmfLSlgZKej_mM25Nu82Erwp2mYS_gu9MGEVPbQEuCMv4s=w2512-h1216-rw)
+
+O Jogador e o Visitante são os dois atores do sistema. O Visitante desempenha atividades que não exigem autenticação, como a listagem dos jogos cadastrados e o registro no sistema. As demais atividades exigem uma sessão válida, portanto ações como a Criação de Anúncios e Proposição de Trocas ou Empréstimos apenas poderão ser executadas pelo Jogador.
+
+Algumas características específicas, como as pré-condições, não podem ser representadas claramente através do Diagrama. As especificações dos casos de Uso, apresentadas em uma seção posterior desta página, ajudam nestes casos.
 
 ### Identificação dos Atores
 
