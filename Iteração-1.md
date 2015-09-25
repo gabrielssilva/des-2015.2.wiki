@@ -4,6 +4,8 @@ Detalhamento da iteração 1, contendo os artefatos gerados nela e o seu cronogr
 
 ## Cronograma
 
+![](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/iteracao1.png)
+
 ## Artefatos Gerados
 
 |Artefato|Descrição|
