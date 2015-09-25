@@ -39,6 +39,8 @@ O cronograma completo pode ser visualizado através do link https://drive.google
 
 As iterações serão detalhadas abaixo:
 
+- [[Iteração Inicial]]
+
 
 ##Recursos
 
