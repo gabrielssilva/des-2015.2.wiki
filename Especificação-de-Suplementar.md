@@ -24,7 +24,7 @@ Os requisitos funcionais foram definidos a partir dos casos de usos, que estão 
 O sistema buscará ter uma interface limpa, intuitiva e de fácil uso. Testes serão feitos durante a implementação das funcionalidades. A usabilidade será testada junto a possíveis usuários do sistema.
 * Será explicado qual o objetivo do site e quais suas funcionalidades.
 * Os usuários irão utilizar o sistema, sem nenhuma ajuda técnica.
-* Após o usuário ter contado com o sistema será aplicado um questionário com perguntas sobre o sistema.
+* Após o usuário ter usado com o sistema será aplicado um questionário com perguntas sobre o sistema.
 
 ##Confiabilidade
 ###Disponibilidade
