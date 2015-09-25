@@ -19,40 +19,23 @@ Documento de visão
 Modelo de Casos de Uso
 
 ##Plano
-Analisar a execução do projeto, saber quais são as atividades a serem feitas e o tempo para que elas sejam executadas. Cada iteração terá duração de 14 dias. 
+Foi definido pelo grupo que cada iteração terá duração de 14 dias. Foi considerada uma iteração inicial, que teve duração de 7 dias, por possuir atividades mais rápidas, relativas a definição de grupo, tema e tecnologia do projeto. Por isso ao todo serão realizadas 7 iterações.
 
-###Cronograma
+Abaixo será mostrado as datas de início e fim das iterações. As atividades, fases e artefatos gerados por cada uma, serão melhor detalhadas no cronograma.
 
-
-|Atividade|Responsável|Início|Fim|
-|---------|-----------|------|---|
-|Fase: Concepção|
-|Iteração 1||17/08/2015|31/08/2015|
-|Formação do grupo|Todos|17/08/2015|17/08/2015|
-|Definição do tema|Todos|21/08/2015|21/08/2015|
-|Definição da tecnologia|Todos|21/08/2015|21/08/2015|
-|Documento de Visão|Ana Carolina e Gabriel|24/09/2015|25/09/2015|
-|Plano de Iteração|Ana Carolina|26/09/2015|28/09/2015|
-|Regras de negócio|Gabriel|31/08/2015|31/08/2015|
-|Especificação de Casos de Uso|Gabriel|29/08/2015|13/09/2015|
-|Especificação Suplementar|Ana Carolina|12/09/2015|12/09/2015|
-|Elaboração|
-|Iteração 2||31/08/2015|13/09/2015|
-|Criação do repositório|Gabriel|02/09/2015|02/09/2015|
-|Diagrama de classe|Cristiano|13/09/2015|13/09/2015|
-|Modelo de Domínio|Cristiano e Gabriel|13/09/2015|13/09/2015|
-|Diagrama de sequência (Cadastro e Jogo)|Ana Carolina|13/09/2015|13/09/2015|
-|Implementação - Fazer Cadastro no Sistema|Cristiano|08/09/2015|11/09/2015|
-|Teste - Manter Usuário|Cristiano|12/09/2015|13/09/2015|
-|1ª Entrega|Todos|14/09/2015|14/09/2015|
+|Iteração|Início|Fim|
+|--------|------|---|
+|inicial|24/08/2015|30/08/2015|
+|1|31/08/2015|13/09/2015|
+|2|14/09/2015|27/09/2015|
+|3|28/09/2015|11/10/2015|
+|4|12/10/2015|25/10/2015|
+|5|26/10/2015|08/11/2015|
+|6|09/11/2015|22/11/2015|
 
 ##Recursos
 
-As iterações são realizadas e planejadas pelos integrantes do grupo Ana Carolina, Cristiano e Gabriel.
-O projeto não visa ter lucro, por estar sendo desenvolvido dentro da disciplina Desenho de Software, ministrada pela professora Milene Serrano, na Universidade de Brasília. 
-
-##Casos de Uso
-Na iteração 2 será desenvolvido o caso de uso Fazer Cadastro no Sistema, referente ao cadastro, alteração e exclusão do perfil do usuário.
+O projeto está sendo desenvolvido dentro da disciplina Desenho de Software, ministrada pela professora Milene Serrano, na Universidade de Brasília, pelos alunos Ana Carolina, Cristiano e Gabriel. Cada aluno irá utilizar seu próprio computador para desenvolvimento do projeto.
 
 ##Critérios de Avaliação
 A funcionalidade será considerada concluída quando:
@@ -62,11 +45,12 @@ A funcionalidade será considerada concluída quando:
 * Estiver testada.
 * Estiver pronta para uso.
 
-A qualidade será aferida junto ao cliente em entregas marcadas durante o semestre.
+A qualidade será aferida junto ao cliente e também com a professora em entregas marcadas durante o semestre.
 
-
-
-
+|Entrega 1|14/09/2015|
+|Entrega 2|09/10/2015|
+|Entrega 3|26/10/2015|
+|Entrega 4|23/11/2015|
 
 
 
