@@ -4,6 +4,7 @@
 |----|------|---------|-----|
 |08/09/2015|1.0| Elaboração Inicial|Ana Carolina|
 |13/09/2015|1.1|Atualização do cronograma|Ana Carolina|
+|28/09/2015|1.2|inclui planejamento da iteração 2|Ana Carolina|
 
 # Plano de Iteração
 
