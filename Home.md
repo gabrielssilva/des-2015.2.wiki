@@ -21,4 +21,5 @@
 
 - [[Modelo de Domínio]]
 - [[Diagramas de Sequência]]
+- [[Contrato de Operações]]
 - [[Documento de Arquitetura]]
