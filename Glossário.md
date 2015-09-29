@@ -3,6 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |07/09/2015|1.0|Versão Inicial|Gabriel Siva|
+|28/09/2015|1.1|Inclui Produtos|Ana Carolina|
 
 ## Introdução
 
@@ -27,6 +28,29 @@ Uma transação é um acordo genérico entre dois usuários. Neste caso, pode se
 
 #### Troca de Jogos
 A troca de jogos consiste em um acordo entre dois usuários, em que a posse de dois ou mais jogos será invertida permanentemente e respectivamente.
+
+###Produtos
+
+#### Plataforma
+
+Os jogos poderão ser para:
+
+* Computador
+* Videogame 
+
+#### Gênero 
+
+|Gênero|Definição|
+|------|---------|
+|Ação|Jogos de ação requerem reflexos rápidos, desafio, coordenação e reação, se subdivide em várias categorias.|
+|Aventura|São jogos em que o jogador assume o papel de um protagonista em uma estória interativa com exploração e resolução de quebra-cabeças.|
+|Estratégia|São jogos que enfatizam habilidades de pensamento e planejamento para alcançar a vitória.|
+|RPG|São jogos que se assimilam aos RPGs de mesa, sua característica principal é o controle de um personagem que se desenvolve ao longa do jogo.|
+|Esporte|São jogos que simulam a prática de esportes individuais ou em equipe.|
+|Corrida|Jogos de corrida são aqueles em que o jogador entra em uma competição de corrida usando veículos de terra, água ou ar.|
+|Jogo on-line|São jogos que, para serem jogados, precisam estar conectados em uma rede, local ou internet.|
+|Simulação|São jogos com o objetivo de simular um mundo real ou fictício.|
+|Plataforma|Jogador corre e pula entre plataformas e obstáculos, enfrentando inimigos e coletando objetos bônus.|
 
 ### Termos Técnicos
 
