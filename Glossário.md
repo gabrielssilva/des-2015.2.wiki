@@ -3,7 +3,8 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |07/09/2015|1.0|Versão Inicial|Gabriel Siva|
-|28/09/2015|1.1|Inclui Produtos|Ana Carolina|
+|28/09/2015|1.1|Inclui seção de Produtos|Ana Carolina|
+|05/10/2015|1.1|Refinamento|Ana Carolina|
 
 ## Introdução
 
