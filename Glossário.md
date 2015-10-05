@@ -54,11 +54,10 @@ Os jogos poderão ser para:
 
 ### Termos Técnicos
 
-#### Framework
-Um produto de software que propõe uma estrutura genérica para facilitar o desenvolvimento de aplicações e ferramentas.
-
-#### Django
-Framework para desenvolvimento web.
-
-#### Python
-Linguagem de Programação
+|Termo|Descrição|
+|-----|---------|
+|Framework|Um produto de software que propõe uma estrutura genérica para facilitar o desenvolvimento de aplicações e ferramentas.|
+|Django|Framework para desenvolvimento web.|
+|Python|É uma linguagem de programação de alto nível, interpretada, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte. |
+|MTV|Mode-Template-View: Modelo de arquitetura utilizada no projeto. Nele a arquitetura é dividida em camadas que interagem entre si.A camada Model consiste nos dados da aplicação, regras de negócios, lógica e funções. As Templates é a camada com a qual o usuário comum interage, ela é a camada de apresentação, o layout. A View está relacionada ao fluxo da aplicação, ela é um intermediário entre a Model e a Template.|
+ 
