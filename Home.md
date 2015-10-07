@@ -15,7 +15,6 @@
 - [[Glossário]]
 - [[Regras de Negócio]]
 - [[Plano de Iteração]]
-- [[Diagrama de Caso de Uso]]
 
 ## Artefatos da Fase de Elaboração
 
