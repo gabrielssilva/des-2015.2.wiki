@@ -1,4 +1,4 @@
-# Especificação de Casos de Uso
+# Modelo de Casos de Uso
 
 ## Histórico de versão
 
@@ -36,7 +36,7 @@ Algumas características específicas, como as pré-condições, não podem ser 
 |UC09|Enviar Mensagem a Jogador|
 |UC10|Fazer Cadastro no Sistema|
 
-## Detalhamento dos Casos de Uso
+## Especificação de Casos de Uso
 
 - [[UC01: Criar Anúncio|Especificação-de-Caso-de-Uso-Criar-Anúncio]]
 - [[UC02: Buscar Game|Especificação-do-Caso-de-Buscar-Game]]
