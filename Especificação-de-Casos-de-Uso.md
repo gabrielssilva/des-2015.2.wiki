@@ -6,10 +6,11 @@
 |----|------|---------|-----|
 |13/09/2015|1.0| Criação do documento e Especificação dos casos de uso|Gabriel Silva|
 |22/09/2015|1.1| Refinamento do Diagrama de Casos de Uso|Gabriel Silva|
+|07/10/2015|1.2|Refinamento do Diagrama de Casos de Uso - inclui login|
 
 ## Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](https://lh4.googleusercontent.com/utVJC9X1qh7IiAKY9G6oaJbtR2b-J9nGKiTd5U3oDwNSgvn7BQFfDeLKCbYq-OPeF90CVoQqxkXUMss=w2512-h1216-rw)
+![https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/UseCase_Diagram_coop.png]
 
 O Jogador e o Visitante são os dois atores do sistema. O Visitante desempenha atividades que não exigem autenticação, como a listagem dos jogos cadastrados e o registro no sistema. As demais atividades exigem uma sessão válida, portanto ações como a Criação de Anúncios e Proposição de Trocas ou Empréstimos apenas poderão ser executadas pelo Jogador.
 
