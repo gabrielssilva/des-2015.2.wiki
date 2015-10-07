@@ -10,7 +10,6 @@
 ## Artefatos da Fase de Concepção
 
 - [[Documento de Visão]]
-- [[Modelo de Caso de Uso]]
 - [[Especificação de Casos de Uso]]
 - [[Especificação Suplementar|Especificação-de-Suplementar]]
 - [[Glossário]]
