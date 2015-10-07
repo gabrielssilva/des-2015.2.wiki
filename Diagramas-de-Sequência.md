@@ -3,10 +3,19 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |13/09/2015|1.0|Elaboração Diagramas Cadastro e Propor troca e Solicitar Empréstimo|Ana Carolina|
+|24/09/2015|1.1|Refinamento dos diagramas|Ana Carolina|
+|06/10/2015|1.2|Elaboração do Diagrama de sequencia Criar Anuncio|Ana Carolina|
 
-## Diagrama de Sequência - cadastrarUsuario
+## Diagramas de Sequência
 
-![Diagrama de Sequência - Cadastro](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/diagrama_de_sequencia_cadastro.png)
+### Registrar no Sistema
 
-## Diagrama de Sequência - trocaEmprestimo
-![Diagrama de Sequência - Jogo](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/jogo.png)
+![](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/Cadastro.png)
+
+### Buscar Game
+
+![](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/buscarGame.png)
+
+### Criar Anúncio
+
+![](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/Criar_Anuncio.png)
