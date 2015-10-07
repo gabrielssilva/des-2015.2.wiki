@@ -24,12 +24,12 @@ A transação de troca de jogos é reflexiva, ou seja, deve ocorrer entre dois u
 
 * **Troca Permanente:** Os jogadores trocam permanentemente seus jogos, sem a definição de uma data de retorno.
 
-* **Troca Temporária:** Uma data de retorno para os jogos deve ser definida. Ao fim deste período, a troca deve ser desfeita, ou o tempo deve ser expandido com acordo prévio.
+* **Troca Temporária:** Uma data de retorno para os jogos deve ser definida. Ao fim deste período, a troca deve ser desfeita, ou o tempo deve ser expandido com acordo prévio. Esse será o empréstimo de jogo.
 
 ### **RN03 - Buscar Game**
-O jogador poderá fazer a busca por um game, estando cadastrado ou não. Porém ele só poderá solicitar troca ou empréstimo se estiver cadastrado. Ou seja, o visitante só poderá visualizar a visualizar as informações sobre o jogo.
+O jogador poderá fazer a busca por um game, estando cadastrado ou não. Porém ele só poderá solicitar troca ou empréstimo se estiver cadastrado. Ou seja, o visitante só poderá visualizar as informações sobre o jogo.
 
-### RN04 - Cadastro Jogador
+### RN04 - Registro do Jogador
 
 O cadastro consistirá no jogador fornecer seus dados, para facilitar a interação com outros jogadores e a troca e empréstimo de games.
 Abaixo serão descritos os dados necessários para o cadastro.
