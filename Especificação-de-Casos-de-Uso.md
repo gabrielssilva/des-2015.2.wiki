@@ -6,7 +6,7 @@
 |----|------|---------|-----|
 |13/09/2015|1.0| Criação do documento e Especificação dos casos de uso|Gabriel Silva|
 |22/09/2015|1.1| Refinamento do Diagrama de Casos de Uso|Gabriel Silva|
-|07/10/2015|1.2|Refinamento do Diagrama de Casos de Uso - inclui login|
+|07/10/2015|1.2|Refinamento do Diagrama de Casos de Uso - inclui login|Ana Carolina|
 
 ## Diagrama de Casos de Uso
 
