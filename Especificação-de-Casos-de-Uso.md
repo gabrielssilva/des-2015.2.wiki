@@ -20,6 +20,7 @@ Algumas características específicas, como as pré-condições, não podem ser 
 |Código|Ator|Descrição|
 |------|----|---------|
 |A01|Jogador|Usuário primário do sistema, capaz de criar, alterar, e pesquisar por anúncios, e solicitar trocas e empréstimos|
+|A02|Visitante|Usuário secundário, que pode navegar pelo site, fazer a busca por jogos e se registrar no sistema.|
 
 ### Identificação dos Casos de Uso
 
