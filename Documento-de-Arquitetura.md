@@ -3,6 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |13/09/2015|1.0|Versão Inicial| Cristiano Costa|
+|07/10/2015|1.1|Refinamento do Documento|Gabriel Silva|
 
 #Coop
 #Documento de Arquitetura de Software
