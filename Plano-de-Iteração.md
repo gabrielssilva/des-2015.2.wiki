@@ -43,7 +43,7 @@ As iterações serão detalhadas abaixo:
 - [[Iteração Inicial]]
 - [[Iteração 1]]
 - [[Iteração 2]]
-
+- [[Iteração 3]]
 
 ##Recursos
 
