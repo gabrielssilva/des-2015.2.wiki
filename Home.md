@@ -1,4 +1,5 @@
 # Wiki
+![COOP](http://i.imgur.com/dCSVFHi.jpg)
 
 ## Integrantes
 
