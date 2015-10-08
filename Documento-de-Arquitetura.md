@@ -68,24 +68,24 @@ Este caso de uso envolve uma utilização bastante específica do framework Djan
 
 
 
-#Visão de Implantação
+#6 Visão de Implantação
 
 O Coop é uma aplicação web, portanto depende de uma instância válida de um servidor web, e do SQLite. Não existem restrições fortes em relação ao ambiente, desde que as demais dependências estejam instaladas e configuradas corretamente.
 
-#Visão de Implementação
+#7 Visão de Implementação
 
 Como dito, deverá ser utilizada um padrão de arquitetura em camadas, especificamente o MTV.
 
 ![Visão Lógica da Arquitetura](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/mtv.png)
 
-##Modelo
+##7.1 Modelo
 
 Se trata da camada da aplicação que representa as entidades do domínio e as regras de negócio. Especificamente no Django, é a camada que tem comunicação direta com os mecanismos de persistência.
 
-##Template
+##7.2 Template
 
 Define como as informações provenientes da camada de modelo serão representadas. É o ponto mais externo da aplicação, representando a interface do usuário.
 
-##Visão
+##7.3 Visão
 
 Define quais serão as informações da camada de Modelo que serão exibidas na camada de Template. Juntamente com esta última, representa a camada de Visão tradicional do modelo MVC. Neste caso, é apenas um intermediário entre a representação do domínio, e a definição do modelo de apresentação.
