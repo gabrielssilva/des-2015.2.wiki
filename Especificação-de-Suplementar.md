@@ -27,9 +27,6 @@ O sistema buscará ter uma interface limpa, intuitiva e de fácil uso. Testes se
 * Após o usuário ter usado com o sistema será aplicado um questionário com perguntas sobre o sistema.
 
 ##Confiabilidade
-###Disponibilidade
-O site terá que ficar disponível sete dias por semana, vinte e quatro horas por dia. Quando for necessário dar manutenção no sistema e que ele fique fora do ar por um período, um aviso será dado aos usuários.
-
 ##Desempenho
 O site deverá ter o menor tempo de resposta possível a cada ação do usuário. Serão feitos testes em fases seguintes do projeto.
 
