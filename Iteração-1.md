@@ -22,6 +22,6 @@ Detalhamento da iteração 1, contendo os artefatos gerados nela e o seu cronogr
 
 ## Casos de Uso
 
-O caso de uso que começou a ser desenvolvido nessa iteração foi o **UC10: Fazer Cadastro no Sistema**, que consiste no registro do jogador no site. Ele está melhor detalhado no documento Especificação de Caso de Uso.
+O caso de uso será desenvolvido nessa iteração é o **UC10: Fazer Cadastro no Sistema**, que consiste no registro do jogador no site. Ele está melhor detalhado no documento Especificação de Caso de Uso.
 
 - [[UC10: Fazer Cadastro no Sistema|Especificação-do-Caso-de-Uso-Fazer-Cadastro-no-Sistema]]
