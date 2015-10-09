@@ -6,18 +6,18 @@ Nesta iteração foram refinados vários artefatos e serão elaborados os contra
 
 ## Artefatos Refinados
 
-Glossário
-Regras de Negócio
-Casos de Uso
-Modelo de Domínio
-Documento de Arquitetura
-Diagrama de Sequência
+* Glossário
+* Regras de Negócio
+* Casos de Uso
+* Modelo de Domínio
+* Documento de Arquitetura
+* Diagrama de Sequência
 
 ## Artefatos Produzidos
 
-Contrato de Operações
-Diagrama de Colaboração
-Diagrama de Classe
+* Contrato de Operações
+* Diagrama de Colaboração
+* Diagrama de Classe
 
 ## Casos de Uso 
 
