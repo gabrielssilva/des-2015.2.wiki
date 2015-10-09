@@ -4,6 +4,8 @@ Nesta iteração foram refinados vários artefatos e elaborados os contratos de 
 
 ## Cronograma
 
+![](https://github.com/gabrielssilva/des-2015.2/blob/2f56be48772323f34eb0aeb875dc23389d9cdd96/dsw/imagens/iteracao3.png)
+
 ## Artefatos Refinados
 
 * Glossário
