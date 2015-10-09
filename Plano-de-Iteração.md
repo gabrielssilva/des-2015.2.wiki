@@ -38,7 +38,7 @@ Abaixo será mostrado as datas de início e fim das iterações. As atividades, 
 
 O cronograma completo pode ser visualizado através do link https://drive.google.com/open?id=0B3yaBD0SgM3dZF9TcE5YcXl1TDA.
 
-As iterações serão detalhadas abaixo:
+### Feedback das Iterações
 
 - [[Iteração Inicial]]
 - [[Iteração 1]]
