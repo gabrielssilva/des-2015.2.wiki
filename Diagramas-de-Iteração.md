@@ -19,3 +19,17 @@
 ### Criar Anúncio
 
 ![](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/Criar_Anuncio.png)
+
+### Propor Troca ou Empréstimo
+
+![](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/ProportrocaouEmprestimo.png)
+
+##Diagramas de Colaboração
+
+### Criar Anúncio
+
+![](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/colaboracao1.png)
+
+### Propor Troca ou Empréstimo
+
+![](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/colaboracao2.png)
