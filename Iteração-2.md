@@ -1,6 +1,6 @@
 # Iteração 2
 
-Nessa iteração serão refinados os documentos feitos na primeira iteração, segundo as correções necessárias apontadas pela professora. Além disso será elaborado o diagrama de classe, e também a evolução no código.
+Nessa iteração foram refinados os documentos feitos na primeira iteração, segundo as correções necessárias apontadas pela professora. 
 
 ## Cronograma
 
