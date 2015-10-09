@@ -5,6 +5,7 @@
 |13/09/2015|1.0|Versão Inicial| Cristiano Costa|
 |07/10/2015|1.1|Refinamento do Documento|Gabriel Silva|
 |07/10/2015|1.2|Adicionando Visão Lógica|Gabriel Silva|
+|08/10/2015|2.0|Adicionando diagramas|Gabriel Silva|
 
 #Coop
 #Documento de Arquitetura de Software
@@ -53,7 +54,7 @@ O projeto Coop tem como objetivo proporcionar a realização de trocas e emprés
 
 A Visão de Caso de Uso descreve o conjunto de casos de uso que representam alguma funcionalidade central ou significativa, do ponto de vista da arquitetura. Tais casos de uso cobrem pontos fundamentais da arquitetura do projeto, e devem ser bem compreendidos para benefício do processo de desenho.
 
-![Diagrama de Caso de Uso](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/Basic%20Use%20Case%20Diagram%20-%20Use%20Case.png)
+![Diagrama de Caso de Uso](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/coop1.png)
 
 ##4.1 Realizações de Caso de Uso
 ##4.1.1 Criar Anúncio
@@ -69,25 +70,34 @@ Este caso de uso envolve uma utilização bastante específica do framework Djan
 
 Devem ser definidos pacotes para cada uma das camadas do padrão MTV, além camadas adicionais para garantir a modularidade do código. O Diagrama de Classes representa todas os módulos definidos, e os relacionamentos utilizados até então.
 
+![Diagrama de Classes](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/classes/classes.png)
+
 ##5.1 Model
 
 A camada de Modelo, por representar as entidades do domínio, será referenciada por mais de uma camada. Uma consideração adicional é que, desde que o Django como _framework_ representa a camada de Controle, é de esperar que a Modelo do MTV contenha um pouco de lógica (questões como validação, por exemplo), o que não acontece na visão tradicional do MVC.
 
 Parte de tal código existente na Modelo será na aplicação dos padrões GRASP Criador e Especialista, que ocorrerá em todos os casos de Agregação e Composição. Nestes casos, o "todo" será responsável por criar e recuperar as instâncias das "partes".
 
+![Diagrama de Classes](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/classes/model.png)
 ##5.2 View
 
 A Camada de Visão, que além de definir "O que será visto?" (trabalhando em conjunto com a camada de Template), define as ações para cada uma das rotas da aplicação. Pode ser considerada como um ponto de entrada de toda interação com o sistema, e fará comunicação com a camada _Manager_, acessando indiretamente a camada de Modelo.
 
+![Diagrama de Classes](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/classes/view.png)
+
 ##5.3 Forms
 
 A camada de Forms não faz parte do MTV, mas é uma forma de agrupar todas as classes usadas para descrever os formulários utilizados na aplicação. Se comunica diretamente com a modelo, de forma a mapear os atributos das entidades, e com a View, para refletir o mesmo mapeamento na camada de Template.
+
+![Diagrama de Classes](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/classes/forms.png)
 
 ##5.4 Manager
 
 A camada de Manager será constituída pelas classes que sobrescrevem os _managers_ padrão para cada uma das entidades da modelo que será manipulada diretamente. Tais _managers_ são responsáveis, em suma, pela comunicação com a camada de persistência, permitindo a personalização dos métodos de criação e recuperação.
 
 A camada inteira será um mecanismo de Indireção na comunicação da camada _View_ com a camada _Model_. Evitando a comunicação direta, esta camada pode se posicionar como intermediária entre a Controle a Modelo, fazendo um paralelo com o MVC tradicional.
+
+![Diagrama de Classes](https://github.com/gabrielssilva/des-2015.2/blob/master/dsw/imagens/classes/manager.png)
 
 ##5.5 Template
 
