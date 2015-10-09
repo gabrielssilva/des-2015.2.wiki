@@ -4,6 +4,7 @@
 |----|------|---------|-----|
 |13/09/2015|1.0|Versão Inicial| Cristiano Costa|
 |07/10/2015|1.1|Refinamento do Documento|Gabriel Silva|
+|07/10/2015|1.2|Adicionando Visão Lógica|Gabriel Silva|
 
 #Coop
 #Documento de Arquitetura de Software
@@ -66,7 +67,31 @@ Este caso de uso envolve uma utilização bastante específica do framework Djan
 
 #5 Visão Lógica
 
+Devem ser definidos pacotes para cada uma das camadas do padrão MTV, além camadas adicionais para garantir a modularidade do código. O Diagrama de Classes representa todas os módulos definidos, e os relacionamentos utilizados até então.
 
+##5.1 Model
+
+A camada de Modelo, por representar as entidades do domínio, será referenciada por mais de uma camada. Uma consideração adicional é que, desde que o Django como _framework_ representa a camada de Controle, é de esperar que a Modelo do MTV contenha um pouco de lógica (questões como validação, por exemplo), o que não acontece na visão tradicional do MVC.
+
+Parte de tal código existente na Modelo será na aplicação dos padrões GRASP Criador e Especialista, que ocorrerá em todos os casos de Agregação e Composição. Nestes casos, o "todo" será responsável por criar e recuperar as instâncias das "partes".
+
+##5.2 View
+
+A Camada de Visão, que além de definir "O que será visto?" (trabalhando em conjunto com a camada de Template), define as ações para cada uma das rotas da aplicação. Pode ser considerada como um ponto de entrada de toda interação com o sistema, e fará comunicação com a camada _Manager_, acessando indiretamente a camada de Modelo.
+
+##5.3 Forms
+
+A camada de Forms não faz parte do MTV, mas é uma forma de agrupar todas as classes usadas para descrever os formulários utilizados na aplicação. Se comunica diretamente com a modelo, de forma a mapear os atributos das entidades, e com a View, para refletir o mesmo mapeamento na camada de Template.
+
+##5.4 Manager
+
+A camada de Manager será constituída pelas classes que sobrescrevem os _managers_ padrão para cada uma das entidades da modelo que será manipulada diretamente. Tais _managers_ são responsáveis, em suma, pela comunicação com a camada de persistência, permitindo a personalização dos métodos de criação e recuperação.
+
+A camada inteira será um mecanismo de Indireção na comunicação da camada _View_ com a camada _Model_. Evitando a comunicação direta, esta camada pode se posicionar como intermediária entre a Controle a Modelo, fazendo um paralelo com o MVC tradicional.
+
+##5.5 Template
+
+Apesar do Template ser uma das camadas propostas pelo padrão MTV, tal módulo é constituído apenas pelas páginas HTML que serão pré-processadas pelo servidor e exibidas ao usuário. Visto que é uma camada de exibição que responde apenas à questão "Como será visto?", deve entrar em contato direto apenas com a camada _View_
 
 
 #6 Visão de Implantação
