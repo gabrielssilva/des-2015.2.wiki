@@ -8,6 +8,7 @@
 |Ana Carolina Lopes da Silva|09/0078659|
 |Cristiano Costa de Sousa|10/44320|
 |Gabriel dos Santos Silva|12/0011727|
+
 ## Artefatos da Fase de Concepção
 
 - [[Documento de Visão]]
