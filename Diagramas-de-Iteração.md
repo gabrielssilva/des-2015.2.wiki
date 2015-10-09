@@ -5,6 +5,8 @@
 |13/09/2015|1.0|Elaboração Diagramas Cadastro e Propor troca e Solicitar Empréstimo|Ana Carolina|
 |24/09/2015|1.1|Refinamento dos diagramas|Ana Carolina|
 |06/10/2015|1.2|Elaboração do Diagrama de sequencia Criar Anuncio|Ana Carolina|
+|08/10/2015|1.3|Refinamento e Elaboração dos diagramas de colaboração|Ana Carolina|
+
 
 ## Diagramas de Sequência
 
