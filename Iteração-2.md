@@ -9,11 +9,11 @@ Nessa iteração serão refinados os documentos feitos na primeira iteração, s
 
 ## Artefatos Refinados
 
-Documento de Visão
-Casos de Uso
-Modelo de Domínio
-Documento de Arquitetura
-Diagramas de Sequência
+* Documento de Visão
+* Casos de Uso
+* Modelo de Domínio
+* Documento de Arquitetura
+* Diagramas de Sequência
 
 ## Casos de Uso
 
