@@ -4,6 +4,21 @@ Nesta iteração foram refinados vários artefatos e serão elaborados os contra
 
 ## Cronograma
 
+## Artefatos Refinados
+
+Glossário
+Regras de Negócio
+Casos de Uso
+Modelo de Domínio
+Documento de Arquitetura
+Diagrama de Sequência
+
+## Artefatos Produzidos
+
+Contrato de Operações
+Diagrama de Colaboração
+Diagrama de Classe
+
 ## Casos de Uso 
 
 Os casos de uso que serão implementados serão Acompanhar Anúncio e por não ter sido terminado na iteração passada também será implementado o Criar Anúncio. 
