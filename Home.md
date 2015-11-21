@@ -24,3 +24,7 @@
 - [[Diagramas de Iteração]]
 - [[Contrato de Operações]]
 - [[Documento de Arquitetura]]
+
+## Padrões Aplicados
+
+-[[GoF]]
