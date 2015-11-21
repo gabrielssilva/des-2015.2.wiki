@@ -27,4 +27,4 @@
 
 ## Padrões Aplicados
 
--[[GoF]]
+- [[GoF]]
