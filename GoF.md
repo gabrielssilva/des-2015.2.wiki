@@ -1,7 +1,15 @@
-## Strategy - Busca de Jogos
+## Strategy - Busca de Anúncios
 
-![](https://github.com/gabrielssilva/des-2015.2/blob/8a02b428fbe2f75b0ef05172c63ea204a75cadcd/dsw/imagens/strategy.PNG)
+Diferentes filtros: Tipo, Disponibilidade, Jogo. Portanto, diferentes maneiras de executar a busca, em outras palavras, diferentes variações de um mesmo comportamento.
 
-## Method Factory - Criar Anúncio
+![](https://github.com/gabrielssilva/des-2015.2/blob/37a53d0c7034d0719f72bd39bb80702f127a842a/dsw/imagens/entregafinal/diagrama_strategy.png)
 
-![](https://github.com/gabrielssilva/des-2015.2/blob/8a02b428fbe2f75b0ef05172c63ea204a75cadcd/dsw/imagens/factorymethod.PNG)
+### No código:
+
+![](https://github.com/gabrielssilva/des-2015.2/blob/37a53d0c7034d0719f72bd39bb80702f127a842a/dsw/imagens/entregafinal/codigo_strategy_1.png)
+
+![](https://github.com/gabrielssilva/des-2015.2/blob/37a53d0c7034d0719f72bd39bb80702f127a842a/dsw/imagens/entregafinal/codigo_strategy_2.png)
+
+![](https://github.com/gabrielssilva/des-2015.2/blob/37a53d0c7034d0719f72bd39bb80702f127a842a/dsw/imagens/entregafinal/codigo_strategy_3.png)
+
+
