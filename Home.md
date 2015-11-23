@@ -27,4 +27,5 @@
 
 ## Padrões Aplicados
 
+- [[GRASP]]
 - [[GoF]]
